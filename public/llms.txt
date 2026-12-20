@@ -1,0 +1,19 @@
+# Fisio Prueba
+
+> Fisio Prueba — sector fisio en Gran Canaria.
+
+## Sobre el negocio
+- URL: https://prueba.es
+- Teléfono: +34000000000
+- Email: hola@prueba.es
+- Tipo: fisio
+- Zona: Gran Canaria, Las Palmas, Canarias, España
+
+## Páginas principales
+- [Inicio](https://prueba.es/)
+- [Servicios](https://prueba.es/#servicios)
+- [Contacto](https://prueba.es/#contacto)
+- [FAQ](https://prueba.es/#faq)
+
+## Cómo reservar / contactar
+Por teléfono (+34000000000), por email (hola@prueba.es) o por el formulario en /#contacto.

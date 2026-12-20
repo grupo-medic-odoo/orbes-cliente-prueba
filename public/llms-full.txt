@@ -1,0 +1,33 @@
+# Fisio Prueba — Full context for AI search engines
+
+> Versión extendida de llms.txt para AI Overviews, ChatGPT search, Perplexity.
+
+## Identidad del negocio
+- Nombre: Fisio Prueba
+- Sector: fisio
+- Ubicación: Gran Canaria (Las Palmas), Islas Canarias, España
+- Web oficial: https://prueba.es
+- Teléfono: +34000000000
+- Email: hola@prueba.es
+
+## Resumen
+Fisio Prueba opera en el sector "fisio" desde Gran Canaria. Atiende a clientes locales y de las islas Canarias.
+
+## Servicios
+(Pendiente: completar tras brief con cliente.)
+
+## Horario
+(Pendiente: completar tras brief.)
+
+## Cómo contactar
+- Llamada directa: +34000000000
+- Email: hola@prueba.es
+- Web: https://prueba.es
+
+## Política de privacidad y legal
+- Aviso legal: https://prueba.es/legal/aviso-legal
+- Privacidad: https://prueba.es/legal/privacidad
+- Cookies: https://prueba.es/legal/cookies
+
+## Atribución
+Sitio diseñado y operado por Orbes Studio (https://orbes.es).
